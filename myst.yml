@@ -17,6 +17,7 @@ project:
     - file: 04.ipynb
     - file: 05.ipynb
     - file: 06.ipynb
+    - file: 07.ipynb
 site:
   template: book-theme
   # options:
